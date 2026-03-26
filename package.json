@@ -1,0 +1,32 @@
+{
+    "name": "ecommerce-recomendations-with-ml",
+    "version": "1.0.0",
+    "description": "An e-commerce recommendation system with TensorFlow.js",
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "start": "vite",
+        "build": "tsc --noEmit && vite build",
+        "type-check": "tsc --noEmit",
+        "lint": "eslint src/**/*.ts",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "ecommerce",
+        "tensorflow",
+        "recommendation",
+        "javascript"
+    ],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "@eslint/js": "^10.0.1",
+        "eslint": "^10.1.0",
+        "typescript": "^5.9.3",
+        "typescript-eslint": "^8.57.2",
+        "vite": "^8.0.3"
+    },
+    "dependencies": {
+        "@tensorflow/tfjs": "^4.22.0"
+    }
+}
